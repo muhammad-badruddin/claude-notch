@@ -4,6 +4,15 @@ A small macOS menu bar app that shows your Claude Code usage in the notch: hover
 
 Inspired by [AgentNotch](https://www.agentnotch.app/).
 
+<p align="center">
+  <img src="docs/screenshot.png" width="500" alt="AgentMonitor expanded on hover">
+</p>
+
+<p align="center">
+  <video src="docs/demo.mov" controls width="500"></video>
+</p>
+
+
 ## How it works
 
 - **Usage %/reset times** — read from Anthropic's `/api/oauth/usage` endpoint (the same one `claude` itself uses for `/usage`). This is an **undocumented, unofficial endpoint** — it could change or break without notice. Your OAuth token is read from the macOS Keychain at runtime (the same place the `claude` CLI stores it) and never touches disk or leaves your machine except in that one HTTPS request to `api.anthropic.com`.
